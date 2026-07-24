@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Detection Results</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+  </head>
+  <body>
+    <div class="container">
+      <h1>Detection Results</h1>
+      <img src="{{ url_for('static', filename='uploads/' + uploaded_filename) }}" alt="Uploaded image" class="preview">
+      <h2>Detected Items</h2>
+      {% if detections %}
+        <ul>
+          {% for item in detections %}
+            <li>{{ item.label }} (confidence: {{ item.confidence }})</li>
+          {% endfor %}
+        </ul>
+      {% else %}
+        <p>No food items were detected. Try another image.</p>
+      {% endif %}
+      <p><a href="{{ url_for('inventory') }}">View inventory</a></p>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,48 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f4f8fb;
+  color: #243447;
+}
+
+.container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 24px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+nav a {
+  margin-right: 12px;
+  text-decoration: none;
+  color: #1f6feb;
+  font-weight: bold;
+}
+
+button, input[type="file"] {
+  margin-top: 12px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: 1px solid #d9e2ec;
+}
+
+button {
+  background: #1f6feb;
+  color: white;
+  cursor: pointer;
+}
+
+.preview {
+  max-width: 100%;
+  border-radius: 8px;
+  margin-top: 16px;
+}
+
+.card {
+  border: 1px solid #e3e8ee;
+  border-radius: 8px;
+  padding: 14px;
+  margin-bottom: 12px;
+}
