@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Smart Fridge Assistant</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+  </head>
+  <body>
+    <div class="container">
+      <h1>Smart Refrigerator Assistant</h1>
+      <p>Upload a photo of your fridge contents and let the assistant identify food items.</p>
+      <nav>
+        <a href="{{ url_for('upload') }}">Upload Image</a>
+        <a href="{{ url_for('inventory') }}">Inventory</a>
+        <a href="{{ url_for('recipes') }}">Recipes</a>
+      </nav>
+    </div>
+  </body>
+</html>
